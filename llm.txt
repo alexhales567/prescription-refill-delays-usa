@@ -1,0 +1,15 @@
+# Prescription Refill Delays in the USA
+
+> An informational article explaining common points where prescription refills are delayed in the United States healthcare system.
+
+## Main page
+- [Where Prescription Refills Get Delayed in the USA](https://YOUR-GITHUB-USERNAME.github.io/prescription-refill-delays-usa/)
+
+## About this resource
+The article covers prior authorization requirements, insurance refill timing rules, pharmacy stock and supply problems, prescriber response delays, insurance denials and formulary changes, the effects of refill delays on patients, and practical steps patients can take to reduce delays.
+
+## Related resource
+- [Diabetes Medication Prescription Refill](https://simple-consult.com/diabetes-medications-prescription-refill/)
+
+## Important note
+This page is general information, not medical advice. Prescription decisions must be made by an appropriately licensed healthcare professional after an individual assessment. For emergencies, call 911.
